@@ -1,7 +1,7 @@
 {
  "v": 1,
- "seq": 10,
- "emitida": "2026-12-22T01:35:51",
+ "seq": 11,
+ "emitida": "2026-12-22T01:36:18",
  "ids": [
   "11cb3b5fbd399ab0f32c",
   "1b94f293f4d9c77e2a03",
@@ -11,5 +11,5 @@
   "b74d2e9853deeb704261"
  ],
  "maquinas": [],
- "sig": "cf53b4021b1824756eba9283c1b1a61ec2fd49c17c6b79c88421b059bfcbb617a2e07dd2367f397a4842b807af583919d3980162e0dbc5d48afdd199cce9b705"
+ "sig": "f7b94f087303a440369e84ab64df58906af0cc256cb06175679f77ed77216316eb74de9c6ce7b79059be488a22d5f52c582bbd439e9339be1a16ee1a0cd60204"
 }
