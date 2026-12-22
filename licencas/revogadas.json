@@ -1,13 +1,14 @@
 {
  "v": 1,
- "seq": 8,
- "emitida": "2026-12-22T01:03:30",
+ "seq": 9,
+ "emitida": "2026-12-22T01:22:22",
  "ids": [
   "11cb3b5fbd399ab0f32c",
+  "1b94f293f4d9c77e2a03",
   "1ff77d08f6868223a8ab",
   "47072343976efd3e3c8c",
   "567d0efad6bdd15b3c24"
  ],
  "maquinas": [],
- "sig": "b3508600febca76f34045666501cf25aac1be8fc1ec6a66054c438cf491f50f01e6af4623e0c9dc4a919ede6e851f41b8bb844f68a13f023da528b483edd8500"
+ "sig": "e6e7e00e981df637aacdcab9bf4a21698ad65fb4d182ce2e1c9070728582841dc601b4b14ec01d77110e78e1f5f3378de9539a6b891748104f094380cb938d08"
 }
